@@ -34,6 +34,7 @@ public class ClickerController : MonoBehaviour
     private int maxHp;
     private int currentHp;
     private int balance;
+    private float coinMultiplier = 1f;
 
     private void OnEnable()
     {
@@ -92,17 +93,22 @@ public class ClickerController : MonoBehaviour
         tapDamage += amount;
     }
 
+    public void AddCoinMultiplier(float bonus)
+    {
+        coinMultiplier += bonus;
+    }
+
     public void ApplyHit(int baseDamage)
     {
         int damage = CalculateDamage(baseDamage, out bool isCrit);
         currentHp = Mathf.Max(0, currentHp - damage);
-        balance += coinsPerHit;
+        balance += Mathf.RoundToInt(coinsPerHit * coinMultiplier);
 
         OnEmojiHit?.Invoke(damage, isCrit);
 
         if (currentHp <= 0)
         {
-            balance += coinsPerBreak;
+            balance += Mathf.RoundToInt(coinsPerBreak * coinMultiplier);
             OnBalanceChanged?.Invoke(balance);
             OnEmojiBroken?.Invoke();
             SpawnNextEmoji();

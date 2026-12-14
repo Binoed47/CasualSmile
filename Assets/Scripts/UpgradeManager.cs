@@ -12,6 +12,11 @@ public class UpgradeManager : MonoBehaviour
     [SerializeField] private float tapCostMultiplier = 1.45f;
     [SerializeField] private int tapDamageBonus = 5;
 
+    [Header("Coin Multiplier Upgrade")]
+    [SerializeField] private int coinUpgradeBaseCost = 40;
+    [SerializeField] private float coinCostMultiplier = 1.6f;
+    [SerializeField] private float coinMultiplierBonus = 0.25f;
+
     [Header("Auto-Clicker Upgrade")]
     [SerializeField] private int autoUpgradeBaseCost = 100;
     [SerializeField] private float autoCostMultiplier = 1.75f;
@@ -21,11 +26,14 @@ public class UpgradeManager : MonoBehaviour
     [SerializeField] private float autoIntervalStep = 0.1f;
 
     public event Action<int, int, bool> OnTapUpgradeChanged;
+    public event Action<int, int, bool> OnCoinUpgradeChanged;
     public event Action<int, int, bool> OnAutoUpgradeChanged;
     public event Action OnUpgradePurchased;
 
     private int tapLevel;
     private int tapCost;
+    private int coinLevel;
+    private int coinCost;
     private int autoLevel;
     private int autoCost;
     private Coroutine autoClickRoutine;
@@ -33,6 +41,7 @@ public class UpgradeManager : MonoBehaviour
     private void Awake()
     {
         tapCost = tapUpgradeBaseCost;
+        coinCost = coinUpgradeBaseCost;
         autoCost = autoUpgradeBaseCost;
     }
 
@@ -79,6 +88,21 @@ public class UpgradeManager : MonoBehaviour
         NotifyAll(clicker.Balance);
     }
 
+    public void BuyCoinUpgrade()
+    {
+        if (clicker == null || !clicker.TrySpendCoins(coinCost))
+        {
+            return;
+        }
+
+        coinLevel++;
+        clicker.AddCoinMultiplier(coinMultiplierBonus);
+        coinCost = Mathf.CeilToInt(coinCost * coinCostMultiplier);
+
+        OnUpgradePurchased?.Invoke();
+        NotifyAll(clicker.Balance);
+    }
+
     public void BuyAutoUpgrade()
     {
         if (clicker == null || !clicker.TrySpendCoins(autoCost))
@@ -106,6 +130,7 @@ public class UpgradeManager : MonoBehaviour
     private void NotifyAll(int balance)
     {
         OnTapUpgradeChanged?.Invoke(tapLevel, tapCost, balance >= tapCost);
+        OnCoinUpgradeChanged?.Invoke(coinLevel, coinCost, balance >= coinCost);
         OnAutoUpgradeChanged?.Invoke(autoLevel, autoCost, balance >= autoCost);
     }
 
