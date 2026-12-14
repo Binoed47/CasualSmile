@@ -1,0 +1,1968 @@
+fileFormatVersion: 2
+guid: 8d7cfdfc94f00e94cb4d0c7c4143be46
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7216932697471039512
+    second: emoji_sheet_0
+  - first:
+      213: -1716033504537566093
+    second: emoji_sheet_1
+  - first:
+      213: 53835143770356416
+    second: emoji_sheet_2
+  - first:
+      213: -3095512070148229378
+    second: emoji_sheet_3
+  - first:
+      213: 7076698171077400989
+    second: emoji_sheet_4
+  - first:
+      213: -7703760439237093965
+    second: emoji_sheet_5
+  - first:
+      213: 7763206974452494477
+    second: emoji_sheet_6
+  - first:
+      213: -5684689292871914539
+    second: emoji_sheet_7
+  - first:
+      213: -7910880975429644032
+    second: emoji_sheet_8
+  - first:
+      213: 4109003490825087800
+    second: emoji_sheet_9
+  - first:
+      213: -3681764969753163213
+    second: emoji_sheet_10
+  - first:
+      213: 1680696187361235672
+    second: emoji_sheet_11
+  - first:
+      213: 8973116610307181591
+    second: emoji_sheet_12
+  - first:
+      213: 7115340969003924799
+    second: emoji_sheet_13
+  - first:
+      213: 7515275301004955209
+    second: emoji_sheet_14
+  - first:
+      213: -2169199038962608830
+    second: emoji_sheet_15
+  - first:
+      213: -193400841625103723
+    second: emoji_sheet_16
+  - first:
+      213: 4981993154533591159
+    second: emoji_sheet_17
+  - first:
+      213: -5910104918845106749
+    second: emoji_sheet_18
+  - first:
+      213: -421173812068126052
+    second: emoji_sheet_19
+  - first:
+      213: 7461170987838024862
+    second: emoji_sheet_20
+  - first:
+      213: 8574748393830973512
+    second: emoji_sheet_21
+  - first:
+      213: -54001265934742862
+    second: emoji_sheet_22
+  - first:
+      213: 8092459358352890694
+    second: emoji_sheet_23
+  - first:
+      213: -1686460563709364392
+    second: emoji_sheet_24
+  - first:
+      213: -3424052161652714262
+    second: emoji_sheet_25
+  - first:
+      213: 3007413356353270133
+    second: emoji_sheet_26
+  - first:
+      213: -238223376115117346
+    second: emoji_sheet_27
+  - first:
+      213: 7220511285844823847
+    second: emoji_sheet_28
+  - first:
+      213: -8528902880123963789
+    second: emoji_sheet_29
+  - first:
+      213: -1941618645541849663
+    second: emoji_sheet_30
+  - first:
+      213: 1832384902116419761
+    second: emoji_sheet_31
+  - first:
+      213: 2878726424091737269
+    second: emoji_sheet_32
+  - first:
+      213: 4269510388743137542
+    second: emoji_sheet_33
+  - first:
+      213: -4636320865474316053
+    second: emoji_sheet_34
+  - first:
+      213: -5529684767151862301
+    second: emoji_sheet_35
+  - first:
+      213: -289555978305854055
+    second: emoji_sheet_36
+  - first:
+      213: 4210666252946523571
+    second: emoji_sheet_37
+  - first:
+      213: -6362096622380387007
+    second: emoji_sheet_38
+  - first:
+      213: 818827666229799239
+    second: emoji_sheet_39
+  - first:
+      213: 5841831689613537002
+    second: emoji_sheet_40
+  - first:
+      213: 4822469119150940262
+    second: emoji_sheet_41
+  - first:
+      213: -3562602572779929413
+    second: emoji_sheet_42
+  - first:
+      213: 7311610910093126497
+    second: emoji_sheet_43
+  - first:
+      213: 6229954069187511927
+    second: emoji_sheet_44
+  - first:
+      213: -7943292256164125416
+    second: emoji_sheet_45
+  - first:
+      213: -3842113014849800971
+    second: emoji_sheet_46
+  - first:
+      213: -1179667588288756583
+    second: emoji_sheet_47
+  - first:
+      213: 6542957104365083483
+    second: emoji_sheet_48
+  - first:
+      213: 4965839216379386537
+    second: emoji_sheet_49
+  - first:
+      213: 7812067647683343403
+    second: emoji_sheet_50
+  - first:
+      213: 5908025189502221859
+    second: emoji_sheet_51
+  - first:
+      213: 6578793040810501645
+    second: emoji_sheet_52
+  - first:
+      213: -1424949035659834305
+    second: emoji_sheet_53
+  - first:
+      213: -2207552244274280631
+    second: emoji_sheet_54
+  - first:
+      213: 4527378866225209958
+    second: emoji_sheet_55
+  - first:
+      213: 1774689146485230861
+    second: emoji_sheet_56
+  - first:
+      213: -1862259996496875256
+    second: emoji_sheet_57
+  - first:
+      213: 2905027020590667910
+    second: emoji_sheet_58
+  - first:
+      213: 1170390276392063567
+    second: emoji_sheet_59
+  - first:
+      213: 8433663839458043952
+    second: emoji_sheet_60
+  - first:
+      213: 7846126456835552510
+    second: emoji_sheet_61
+  - first:
+      213: -990176820853461053
+    second: emoji_sheet_62
+  - first:
+      213: 6595041449712161161
+    second: emoji_sheet_63
+  - first:
+      213: 6984625182060735026
+    second: emoji_sheet_64
+  - first:
+      213: -1352699921166995493
+    second: emoji_sheet_65
+  - first:
+      213: -608821288157489908
+    second: emoji_sheet_66
+  - first:
+      213: -8345898906074280613
+    second: emoji_sheet_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: emoji_01
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 741
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e749c1b6a0f4c04f8a5e6a7d487a466
+      internalID: -1196777664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_02
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 741
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e89703524c1db459ac5fa4549298c0
+      internalID: -5730374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_03
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 741
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45840f599afc91d4e9329536d97ab913
+      internalID: -109175498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_04
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 741
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 125050022f86fd8419daa7216512370c
+      internalID: 1938755340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_05
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 741
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4725a1fb890d94d9c9f46ad544cd95
+      internalID: 1021726240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_06
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 741
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1515d0a2c5f5a994d9b89e09953ba006
+      internalID: 688557769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_07
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 741
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 430f24bdbe5ca7547ac64b9b4dcde507
+      internalID: 117194240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_08
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 741
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1dd5c4df6c657d4583aab312f5340df
+      internalID: 806507618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_09
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 741
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96cabd6f993466548ad084bbc1af339d
+      internalID: -1898659592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_10
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 740
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f7aa32fdf34e7428a062b05e03aca4
+      internalID: 1137572986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_11
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 740
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e1183b82b9ed344c9a1be11bad5840f
+      internalID: 2061219349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_12
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 634
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb212e1e7b4d6e74996c949558bdc6f8
+      internalID: 1702765688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_13
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 634
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f2a333d64bf5a4eb13bc1d3b8ce17e
+      internalID: -849086099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_14
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 634
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2017dd11380ae544884c3862c8f50522
+      internalID: -1756697243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_15
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 634
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a05235af0b0b22346ae70ef99662fc04
+      internalID: -40256171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_16
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 634
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6935b5b097678df4497c2ddc8953f9e4
+      internalID: 1632530171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_17
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 634
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1e4bb61e2930e74d853beb7010740af
+      internalID: -468393196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_18
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 634
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7a0be42eba56447b4364f60c89c966
+      internalID: 1669958918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_19
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 634
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a8d2262469ae649ab712d0474871f9
+      internalID: 1088787229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_20
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 634
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c89be7a0ab3f9479ac6cf26a5ba0f9
+      internalID: 147159178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_21
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 634
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d93b2565031270418b83cfdb9f6eda4
+      internalID: -186502965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_22
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 633
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92152ccf709c8db479423cad786ab3c8
+      internalID: 1513674206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_23
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 527
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f4f79fbe1f9e874ba478ffbb0fa097e
+      internalID: -833518641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_24
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 527
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10191ae7b74568043b07b38924da35aa
+      internalID: 1099050411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_25
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 527
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a4998fe89344e743bfa6b72a9591c66
+      internalID: -898206844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_26
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 527
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a8db9ad970337b428567c9f2e0bbfe1
+      internalID: -1340468988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_27
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 527
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c53dac3ede80d3418f1bb83752171af
+      internalID: 1006289126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_28
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 527
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f38b72e23ec05c4893d9f23194fbd83
+      internalID: 329476581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_29
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 527
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66ba955db641a724a8aabdfb5ecca66d
+      internalID: 1900389738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_30
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 527
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e7a573aa7bc4c440963733a6e9bb72e
+      internalID: 1362016735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_31
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 527
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4629d54e21c8c646939dcb075016ea7
+      internalID: -632592386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_32
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 526
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c459b097ed4856e42940c14b94c739c4
+      internalID: 726068129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_33
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 526
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4928dc4b3f681e43b860dc38ee8ec9a
+      internalID: 799583350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_34
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 420
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 523b83ae58758d24488d56dce915e2df
+      internalID: -1930986162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_35
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 418
+        width: 72
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5311f585255bba47b50f420d7ef47f4
+      internalID: -1486093683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_36
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 420
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c40be2cf5b907724a9ba4541f98f86ba
+      internalID: 1732104988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_37
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 420
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c298d77b09c26a4e8132466537c41f9
+      internalID: -1341494346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_38
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 420
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f6dfec9477f9d4c8bc6ba38073e61d
+      internalID: -397215887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_39
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 418
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a2c2388ac90cec40ab260a8bdaad731
+      internalID: 1956290409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_40
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 417
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bea7cc5d260005c4b9253ffc6fd74308
+      internalID: -2083470852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_41
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 417
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59f051f1118e90f439ccbc858ea4eb31
+      internalID: -641709281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_42
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 420
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 233aa656e055bed4189c738a9c9d5ec6
+      internalID: 835173368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_43
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 419
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66929eae44ce1514cb49a04cbc5d239a
+      internalID: 1558678157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_44
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 419
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8759555ba519cb4a9e795f48921d273
+      internalID: 1117918043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_45
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 313
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ab0a9277ea90cd40ac77c5287ec3c54
+      internalID: 24347684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_46
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 313
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09427520cb9ff0b41b4d483821f8d997
+      internalID: 1253325179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_47
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 314
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d7b22d56b9153c438b600025d9fc4a6
+      internalID: -208665007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_48
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 313
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dd8290839c2ad24cbca1df7f11ee283
+      internalID: 1466454094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_49
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 313
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b93d61aba2c233941ad03aa23bf0ba78
+      internalID: 548337699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_50
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 313
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8cc9132ea01c0245a1ae8fed2cbf77f
+      internalID: 1305406164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_51
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 313
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f879ec1d170b984ea80251af454e681
+      internalID: 1370317689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_52
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 313
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea515dd9fc30c5f4a91bdbf65fe50aa8
+      internalID: 51099558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_53
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 313
+        width: 67
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e0fb93fb2600ea44a56407cd856292c
+      internalID: -805455511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_54
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 310
+        width: 67
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 764b5a8ddd8123e448422a95124b50ef
+      internalID: -2083620733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_55
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 312
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e72bef9d1f4a624fbcd93060e66cb39
+      internalID: 422987240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_56
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 206
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a04778b6e70d94ab0b89983c98c8cb
+      internalID: -2122067325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_57
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 207
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47093c7426ffca4489c866582813d4c3
+      internalID: 1899561436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_58
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 207
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8699218c5bfbf0646a61820f28af07e4
+      internalID: 22024433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_59
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 207
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f3f059c9b755f04aac3b37de6285f11
+      internalID: 716543541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_60
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 207
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea1f1649220b0364b87774b23be4b661
+      internalID: 1379163920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_61
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 207
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb9e3035231599a4780237ee45ef75af
+      internalID: 72903801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_62
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 204
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7905cf3358ef3f458caedbf520ee9a6
+      internalID: 2060944580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_63
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 204
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e184bc116dfb734c9aa774259a69304
+      internalID: 1668266773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_64
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 206
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfaadf8c6f4446b4f96e7e7f59b6abce
+      internalID: 527553207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_65
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 206
+        width: 70
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e890f839bb84dd4f9178d43c550ab08
+      internalID: -869246012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_66
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 206
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca08003d71bf82468fe6ca054a2b8ff
+      internalID: -549421275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_67
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 98
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3647f81d18578f54db2270baed6bdb40
+      internalID: 974625033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emoji_68
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 102
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 059fce4acd2bf3a458a20445cf3b9df5
+      internalID: -322689415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e1a2053dab09ad44db119d644231e1fb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      emoji_01: -1196777664
+      emoji_02: -5730374
+      emoji_03: -109175498
+      emoji_04: 1938755340
+      emoji_05: 1021726240
+      emoji_06: 688557769
+      emoji_07: 117194240
+      emoji_08: 806507618
+      emoji_09: -1898659592
+      emoji_10: 1137572986
+      emoji_11: 2061219349
+      emoji_12: 1702765688
+      emoji_13: -849086099
+      emoji_14: -1756697243
+      emoji_15: -40256171
+      emoji_16: 1632530171
+      emoji_17: -468393196
+      emoji_18: 1669958918
+      emoji_19: 1088787229
+      emoji_20: 147159178
+      emoji_21: -186502965
+      emoji_22: 1513674206
+      emoji_23: -833518641
+      emoji_24: 1099050411
+      emoji_25: -898206844
+      emoji_26: -1340468988
+      emoji_27: 1006289126
+      emoji_28: 329476581
+      emoji_29: 1900389738
+      emoji_30: 1362016735
+      emoji_31: -632592386
+      emoji_32: 726068129
+      emoji_33: 799583350
+      emoji_34: -1930986162
+      emoji_35: -1486093683
+      emoji_36: 1732104988
+      emoji_37: -1341494346
+      emoji_38: -397215887
+      emoji_39: 1956290409
+      emoji_40: -2083470852
+      emoji_41: -641709281
+      emoji_42: 835173368
+      emoji_43: 1558678157
+      emoji_44: 1117918043
+      emoji_45: 24347684
+      emoji_46: 1253325179
+      emoji_47: -208665007
+      emoji_48: 1466454094
+      emoji_49: 548337699
+      emoji_50: 1305406164
+      emoji_51: 1370317689
+      emoji_52: 51099558
+      emoji_53: -805455511
+      emoji_54: -2083620733
+      emoji_55: 422987240
+      emoji_56: -2122067325
+      emoji_57: 1899561436
+      emoji_58: 22024433
+      emoji_59: 716543541
+      emoji_60: 1379163920
+      emoji_61: 72903801
+      emoji_62: 2060944580
+      emoji_63: 1668266773
+      emoji_64: 527553207
+      emoji_65: -869246012
+      emoji_66: -549421275
+      emoji_67: 974625033
+      emoji_68: -322689415
+      emoji_sheet_0: 7216932697471039512
+      emoji_sheet_1: -1716033504537566093
+      emoji_sheet_10: -3681764969753163213
+      emoji_sheet_11: 1680696187361235672
+      emoji_sheet_12: 8973116610307181591
+      emoji_sheet_13: 7115340969003924799
+      emoji_sheet_14: 7515275301004955209
+      emoji_sheet_15: -2169199038962608830
+      emoji_sheet_16: -193400841625103723
+      emoji_sheet_17: 4981993154533591159
+      emoji_sheet_18: -5910104918845106749
+      emoji_sheet_19: -421173812068126052
+      emoji_sheet_2: 53835143770356416
+      emoji_sheet_20: 7461170987838024862
+      emoji_sheet_21: 8574748393830973512
+      emoji_sheet_22: -54001265934742862
+      emoji_sheet_23: 8092459358352890694
+      emoji_sheet_24: -1686460563709364392
+      emoji_sheet_25: -3424052161652714262
+      emoji_sheet_26: 3007413356353270133
+      emoji_sheet_27: -238223376115117346
+      emoji_sheet_28: 7220511285844823847
+      emoji_sheet_29: -8528902880123963789
+      emoji_sheet_3: -3095512070148229378
+      emoji_sheet_30: -1941618645541849663
+      emoji_sheet_31: 1832384902116419761
+      emoji_sheet_32: 2878726424091737269
+      emoji_sheet_33: 4269510388743137542
+      emoji_sheet_34: -4636320865474316053
+      emoji_sheet_35: -5529684767151862301
+      emoji_sheet_36: -289555978305854055
+      emoji_sheet_37: 4210666252946523571
+      emoji_sheet_38: -6362096622380387007
+      emoji_sheet_39: 818827666229799239
+      emoji_sheet_4: 7076698171077400989
+      emoji_sheet_40: 5841831689613537002
+      emoji_sheet_41: 4822469119150940262
+      emoji_sheet_42: -3562602572779929413
+      emoji_sheet_43: 7311610910093126497
+      emoji_sheet_44: 6229954069187511927
+      emoji_sheet_45: -7943292256164125416
+      emoji_sheet_46: -3842113014849800971
+      emoji_sheet_47: -1179667588288756583
+      emoji_sheet_48: 6542957104365083483
+      emoji_sheet_49: 4965839216379386537
+      emoji_sheet_5: -7703760439237093965
+      emoji_sheet_50: 7812067647683343403
+      emoji_sheet_51: 5908025189502221859
+      emoji_sheet_52: 6578793040810501645
+      emoji_sheet_53: -1424949035659834305
+      emoji_sheet_54: -2207552244274280631
+      emoji_sheet_55: 4527378866225209958
+      emoji_sheet_56: 1774689146485230861
+      emoji_sheet_57: -1862259996496875256
+      emoji_sheet_58: 2905027020590667910
+      emoji_sheet_59: 1170390276392063567
+      emoji_sheet_6: 7763206974452494477
+      emoji_sheet_60: 8433663839458043952
+      emoji_sheet_61: 7846126456835552510
+      emoji_sheet_62: -990176820853461053
+      emoji_sheet_63: 6595041449712161161
+      emoji_sheet_64: 6984625182060735026
+      emoji_sheet_65: -1352699921166995493
+      emoji_sheet_66: -608821288157489908
+      emoji_sheet_67: -8345898906074280613
+      emoji_sheet_7: -5684689292871914539
+      emoji_sheet_8: -7910880975429644032
+      emoji_sheet_9: 4109003490825087800
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
