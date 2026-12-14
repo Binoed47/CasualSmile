@@ -4,18 +4,31 @@ using UnityEngine;
 public class ShardManager : MonoBehaviour
 {
     [Header("References")]
-    [SerializeField] private ShardSpawner spawner;
+    [SerializeField] private ClickerController clicker;
+
+    [Header("Earning")]
+    [SerializeField] private float shardsPerClick = 0.5f;
 
     [Header("Skins")]
     [SerializeField] private Sprite[] skinSprites;
-    [SerializeField] private int[] skinCosts = { 0, 25, 60, 120, 250, 500 };
+    [SerializeField] private int[] skinCosts = { 0, 50, 150, 350, 750, 1500 };
+    [SerializeField] private float[] skinCoinMultipliers = { 1f, 2f, 2.5f, 3f, 6f, 10f };
 
-    public event Action<int> OnShardsChanged;
+    public event Action<float> OnShardsChanged;
     public event Action OnShopUpdated;
     public event Action OnShopPurchased;
 
-    public int Shards => shards;
+    public float Shards => shards;
     public int SelectedSkinIndex => selectedSkinIndex;
+
+    public float CurrentCoinMultiplier
+    {
+        get
+        {
+            if (skinCoinMultipliers == null || skinCoinMultipliers.Length == 0) return 1f;
+            return skinCoinMultipliers[Mathf.Clamp(selectedSkinIndex, 0, skinCoinMultipliers.Length - 1)];
+        }
+    }
 
     public Sprite CurrentSkinSprite
     {
@@ -26,7 +39,7 @@ public class ShardManager : MonoBehaviour
         }
     }
 
-    private int shards;
+    private float shards;
     private int selectedSkinIndex;
     private bool[] unlockedSkins;
 
@@ -42,17 +55,17 @@ public class ShardManager : MonoBehaviour
 
     private void OnEnable()
     {
-        if (spawner != null)
+        if (clicker != null)
         {
-            spawner.OnShardsDropped += HandleShardsDropped;
+            clicker.OnEmojiHit += HandleEmojiHit;
         }
     }
 
     private void OnDisable()
     {
-        if (spawner != null)
+        if (clicker != null)
         {
-            spawner.OnShardsDropped -= HandleShardsDropped;
+            clicker.OnEmojiHit -= HandleEmojiHit;
         }
     }
 
@@ -76,6 +89,12 @@ public class ShardManager : MonoBehaviour
     {
         if (skinCosts == null || index < 0 || index >= skinCosts.Length) return 0;
         return skinCosts[index];
+    }
+
+    public float GetMultiplier(int index)
+    {
+        if (skinCoinMultipliers == null || index < 0 || index >= skinCoinMultipliers.Length) return 1f;
+        return skinCoinMultipliers[index];
     }
 
     public Sprite GetSkinSprite(int index)
@@ -113,11 +132,11 @@ public class ShardManager : MonoBehaviour
         OnShopUpdated?.Invoke();
     }
 
-    private void HandleShardsDropped(int amount)
+    private void HandleEmojiHit(int damage, bool isCrit)
     {
-        if (amount <= 0) return;
+        if (shardsPerClick <= 0f) return;
 
-        shards += amount;
+        shards += shardsPerClick;
         OnShardsChanged?.Invoke(shards);
         OnShopUpdated?.Invoke();
     }

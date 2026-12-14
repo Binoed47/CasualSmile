@@ -17,9 +17,13 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip breakClip;
     [SerializeField] private AudioClip upgradeClip;
 
-    [Header("Pitch Variation")]
+    [Header("Pitch & Volume")]
     [SerializeField] private float minPitch = 0.9f;
     [SerializeField] private float maxPitch = 1.12f;
+    [SerializeField] private float hitVolumeScale = 0.8f;
+    [SerializeField] private float critVolumeScale = 0.45f;
+    [SerializeField] private float breakVolumeScale = 0.85f;
+    [SerializeField] private float upgradeVolumeScale = 0.75f;
 
     [Header("References")]
     [SerializeField] private ClickerController clicker;
@@ -79,22 +83,23 @@ public class AudioManager : MonoBehaviour
         if (clip == null) return;
 
         sfxSource.pitch = Random.Range(minPitch, maxPitch);
-        sfxSource.PlayOneShot(clip);
+        float volumeScale = isCrit && critClip != null ? critVolumeScale : hitVolumeScale;
+        sfxSource.PlayOneShot(clip, volumeScale);
     }
 
     private void HandleEmojiBroken()
     {
         if (sfxSource == null || breakClip == null) return;
 
-        sfxSource.pitch = 1f;
-        sfxSource.PlayOneShot(breakClip);
+        sfxSource.pitch = Random.Range(0.95f, 1.05f);
+        sfxSource.PlayOneShot(breakClip, breakVolumeScale);
     }
 
     private void PlayUpgradeSound()
     {
         if (uiSource == null || upgradeClip == null) return;
 
-        uiSource.pitch = 1f;
-        uiSource.PlayOneShot(upgradeClip);
+        uiSource.pitch = Random.Range(0.98f, 1.04f);
+        uiSource.PlayOneShot(upgradeClip, upgradeVolumeScale);
     }
 }

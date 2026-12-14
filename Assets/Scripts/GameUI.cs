@@ -187,11 +187,12 @@ public class GameUI : MonoBehaviour
         }
     }
 
-    private void UpdateShardsUI(int shards)
+    private void UpdateShardsUI(float shards)
     {
         if (shardsText != null)
         {
-            shardsText.text = $"Shards: {FormatNumber(shards)}";
+            string formatted = shards < 1000f ? $"{shards:0.#}" : FormatNumber(Mathf.FloorToInt(shards));
+            shardsText.text = $"Shards: {formatted}";
         }
     }
 
@@ -221,9 +222,10 @@ public class GameUI : MonoBehaviour
 
             if (skinButtonTexts != null && i < skinButtonTexts.Length && skinButtonTexts[i] != null)
             {
-                if (equipped) skinButtonTexts[i].text = "Equipped";
-                else if (unlocked) skinButtonTexts[i].text = "Equip";
-                else skinButtonTexts[i].text = $"{FormatNumber(cost)} Shards";
+                string multText = $"{shardManager.GetMultiplier(i):0.#}x Coins";
+                if (equipped) skinButtonTexts[i].text = $"Equipped ({multText})";
+                else if (unlocked) skinButtonTexts[i].text = $"Equip ({multText})";
+                else skinButtonTexts[i].text = $"{FormatNumber(cost)} Shards\n({multText})";
             }
         }
     }

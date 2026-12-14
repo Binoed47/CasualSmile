@@ -8,6 +8,7 @@ public class ClickerController : MonoBehaviour
     [SerializeField] private Image emojiImage;
     [SerializeField] private Image crackImage;
     [SerializeField] private Button emojiButton;
+    [SerializeField] private ShardManager shardManager;
 
     [Header("Sprites")]
     [SerializeField] private Sprite[] emojiSprites;
@@ -102,13 +103,14 @@ public class ClickerController : MonoBehaviour
     {
         int damage = CalculateDamage(baseDamage, out bool isCrit);
         currentHp = Mathf.Max(0, currentHp - damage);
-        balance += Mathf.RoundToInt(coinsPerHit * coinMultiplier);
+        float totalMultiplier = coinMultiplier * (shardManager != null ? shardManager.CurrentCoinMultiplier : 1f);
+        balance += Mathf.RoundToInt(coinsPerHit * totalMultiplier);
 
         OnEmojiHit?.Invoke(damage, isCrit);
 
         if (currentHp <= 0)
         {
-            balance += Mathf.RoundToInt(coinsPerBreak * coinMultiplier);
+            balance += Mathf.RoundToInt(coinsPerBreak * totalMultiplier);
             OnBalanceChanged?.Invoke(balance);
             OnEmojiBroken?.Invoke();
             SpawnNextEmoji();
