@@ -2860,7 +2860,7 @@ GameObject:
   m_Component:
   - component: {fileID: 863658530}
   m_Layer: 0
-  m_Name: --- MANAGERS ---
+  m_Name: ---Managers---
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5351,7 +5351,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1458989171}
   m_Layer: 0
-  m_Name: --- UI ---
+  m_Name: ---UI---
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5450,7 +5450,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1639522810}
   m_Layer: 0
-  m_Name: --- GAMEPLAY ---
+  m_Name: ---Gameplay---
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
