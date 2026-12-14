@@ -27,6 +27,9 @@ public class ClickerController : MonoBehaviour
     public event Action<int, bool> OnEmojiHit;
     public event Action OnEmojiBroken;
 
+    public int Balance => balance;
+    public int TapDamage => tapDamage;
+
     private int currentEmojiIndex;
     private int maxHp;
     private int currentHp;
@@ -70,6 +73,23 @@ public class ClickerController : MonoBehaviour
     private void HandleEmojiClick()
     {
         ApplyHit(tapDamage);
+    }
+
+    public bool TrySpendCoins(int amount)
+    {
+        if (amount < 0 || balance < amount)
+        {
+            return false;
+        }
+
+        balance -= amount;
+        OnBalanceChanged?.Invoke(balance);
+        return true;
+    }
+
+    public void AddTapDamage(int amount)
+    {
+        tapDamage += amount;
     }
 
     public void ApplyHit(int baseDamage)
