@@ -3849,7 +3849,7 @@ GameObject:
   - component: {fileID: 1120594463}
   - component: {fileID: 1120594462}
   m_Layer: 0
-  m_Name: AutoClickerBob
+  m_Name: AutoClickerJohnCOLLIDER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
