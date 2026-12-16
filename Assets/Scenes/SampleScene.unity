@@ -1322,14 +1322,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeManager
   clicker: {fileID: 467938894}
-  tapUpgradeBaseCost: 15
-  tapCostMultiplier: 1.45
+  tapUpgradeBaseCost: 10
+  tapCostMultiplier: 1.35
   tapDamageBonus: 5
-  coinUpgradeBaseCost: 40
-  coinCostMultiplier: 1.6
+  coinUpgradeBaseCost: 25
+  coinCostMultiplier: 1.45
   coinMultiplierBonus: 0.25
-  autoUpgradeBaseCost: 100
-  autoCostMultiplier: 1.75
+  autoUpgradeBaseCost: 70
+  autoCostMultiplier: 1.55
   autoBaseDamage: 8
   autoBaseInterval: 1
   autoMinInterval: 0.25
@@ -1535,7 +1535,7 @@ Camera:
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
-  m_TargetEye: 0
+  m_TargetEye: 3
   m_HDR: 1
   m_AllowMSAA: 0
   m_AllowDynamicResolution: 0

@@ -18,8 +18,13 @@ public class FloatingText : MonoBehaviour
         rectTransform = GetComponent<RectTransform>();
     }
 
-    public void Setup(int damage, bool isCrit)
+    public void Setup(int damage, bool isCrit, Vector2 anchoredPos)
     {
+        if (rectTransform != null)
+        {
+            rectTransform.anchoredPosition = anchoredPos;
+        }
+
         if (label == null)
         {
             return;

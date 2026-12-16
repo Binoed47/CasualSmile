@@ -8,18 +8,18 @@ public class UpgradeManager : MonoBehaviour
     [SerializeField] private ClickerController clicker;
 
     [Header("Tap Power Upgrade")]
-    [SerializeField] private int tapUpgradeBaseCost = 15;
-    [SerializeField] private float tapCostMultiplier = 1.45f;
+    [SerializeField] private int tapUpgradeBaseCost = 10;
+    [SerializeField] private float tapCostMultiplier = 1.35f;
     [SerializeField] private int tapDamageBonus = 5;
 
     [Header("Coin Multiplier Upgrade")]
-    [SerializeField] private int coinUpgradeBaseCost = 40;
-    [SerializeField] private float coinCostMultiplier = 1.6f;
+    [SerializeField] private int coinUpgradeBaseCost = 25;
+    [SerializeField] private float coinCostMultiplier = 1.45f;
     [SerializeField] private float coinMultiplierBonus = 0.25f;
 
     [Header("Auto-Clicker Upgrade")]
-    [SerializeField] private int autoUpgradeBaseCost = 100;
-    [SerializeField] private float autoCostMultiplier = 1.75f;
+    [SerializeField] private int autoUpgradeBaseCost = 70;
+    [SerializeField] private float autoCostMultiplier = 1.55f;
     [SerializeField] private int autoBaseDamage = 8;
     [SerializeField] private float autoBaseInterval = 1f;
     [SerializeField] private float autoMinInterval = 0.25f;
@@ -136,10 +136,19 @@ public class UpgradeManager : MonoBehaviour
 
     private IEnumerator AutoClickLoop()
     {
+        float lastInterval = -1f;
+        WaitForSeconds wait = null;
+
         while (autoLevel > 0)
         {
             float interval = Mathf.Max(autoMinInterval, autoBaseInterval - (autoLevel - 1) * autoIntervalStep);
-            yield return new WaitForSeconds(interval);
+            if (!Mathf.Approximately(interval, lastInterval))
+            {
+                lastInterval = interval;
+                wait = new WaitForSeconds(interval);
+            }
+
+            yield return wait;
 
             if (clicker != null)
             {

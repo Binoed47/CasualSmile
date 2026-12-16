@@ -143,16 +143,7 @@ public class ClickerController : MonoBehaviour
         }
 
         float damageRatio = 1f - (float)currentHp / maxHp;
-        int stageIndex = 0;
-
-        for (int i = 0; i < crackSprites.Length; i++)
-        {
-            float threshold = (float)i / crackSprites.Length;
-            if (damageRatio >= threshold)
-            {
-                stageIndex = i;
-            }
-        }
+        int stageIndex = Mathf.Clamp(Mathf.FloorToInt(damageRatio * crackSprites.Length), 0, crackSprites.Length - 1);
 
         crackImage.sprite = crackSprites[stageIndex];
         crackImage.enabled = crackImage.sprite != null;

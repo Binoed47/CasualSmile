@@ -35,15 +35,10 @@ public class FloatingLogSpawner : MonoBehaviour
         }
 
         FloatingText popup = Instantiate(popupPrefab, container);
-        RectTransform rt = popup.GetComponent<RectTransform>();
-        if (rt != null)
-        {
-            rt.anchoredPosition = baseOffset + new Vector2(
-                Random.Range(-spawnJitter.x, spawnJitter.x),
-                Random.Range(-spawnJitter.y, spawnJitter.y)
-            );
-        }
-
-        popup.Setup(damage, isCrit);
+        Vector2 pos = baseOffset + new Vector2(
+            Random.Range(-spawnJitter.x, spawnJitter.x),
+            Random.Range(-spawnJitter.y, spawnJitter.y)
+        );
+        popup.Setup(damage, isCrit, pos);
     }
 }

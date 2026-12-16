@@ -232,40 +232,29 @@ public class GameUI : MonoBehaviour
 
     private void UpdateTapButton(int level, int cost, bool canAfford)
     {
-        if (tapPowerButton != null)
-        {
-            tapPowerButton.interactable = canAfford;
-        }
-
-        if (tapPowerText != null)
-        {
-            tapPowerText.text = $"Tap Power (Lv.{level})\nCost: {FormatNumber(cost)}";
-        }
+        SetUpgradeButton(tapPowerButton, tapPowerText, "Tap Power", level, cost, canAfford);
     }
 
     private void UpdateCoinButton(int level, int cost, bool canAfford)
     {
-        if (coinMultiplierButton != null)
-        {
-            coinMultiplierButton.interactable = canAfford;
-        }
-
-        if (coinMultiplierText != null)
-        {
-            coinMultiplierText.text = $"Coin Boost (Lv.{level})\nCost: {FormatNumber(cost)}";
-        }
+        SetUpgradeButton(coinMultiplierButton, coinMultiplierText, "Coin Boost", level, cost, canAfford);
     }
 
     private void UpdateAutoButton(int level, int cost, bool canAfford)
     {
-        if (autoClickerButton != null)
+        SetUpgradeButton(autoClickerButton, autoClickerText, "Auto-Clicker", level, cost, canAfford);
+    }
+
+    private static void SetUpgradeButton(Button button, TMP_Text label, string title, int level, int cost, bool canAfford)
+    {
+        if (button != null)
         {
-            autoClickerButton.interactable = canAfford;
+            button.interactable = canAfford;
         }
 
-        if (autoClickerText != null)
+        if (label != null)
         {
-            autoClickerText.text = $"Auto-Clicker (Lv.{level})\nCost: {FormatNumber(cost)}";
+            label.text = $"{title} (Lv.{level})\nCost: {FormatNumber(cost)}";
         }
     }
 
