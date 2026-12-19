@@ -20,16 +20,7 @@ public class FloatingText : MonoBehaviour
 
     public void Setup(int damage, bool isCrit, Vector2 anchoredPos)
     {
-        if (rectTransform != null)
-        {
-            rectTransform.anchoredPosition = anchoredPos;
-        }
-
-        if (label == null)
-        {
-            return;
-        }
-
+        rectTransform.anchoredPosition = anchoredPos;
         label.text = isCrit ? $"CRIT -{damage}!" : $"-{damage}";
         baseColor = isCrit ? critColor : normalColor;
         label.color = baseColor;
@@ -39,21 +30,13 @@ public class FloatingText : MonoBehaviour
     private void Update()
     {
         elapsed += Time.deltaTime;
-        if (rectTransform != null)
-        {
-            rectTransform.anchoredPosition += Vector2.up * (floatSpeed * Time.deltaTime);
-        }
+        rectTransform.anchoredPosition += Vector2.up * (floatSpeed * Time.deltaTime);
 
-        if (label != null)
-        {
-            Color c = baseColor;
-            c.a = Mathf.Clamp01(1f - elapsed / duration);
-            label.color = c;
-        }
+        Color c = baseColor;
+        c.a = Mathf.Clamp01(1f - elapsed / duration);
+        label.color = c;
 
         if (elapsed >= duration)
-        {
             Destroy(gameObject);
-        }
     }
 }

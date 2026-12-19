@@ -4,13 +4,11 @@ using UnityEngine.UI;
 
 public class GameUI : MonoBehaviour
 {
-    [Header("References")]
     [SerializeField] private ClickerController clicker;
     [SerializeField] private Slider hpSlider;
     [SerializeField] private TMP_Text hpText;
     [SerializeField] private TMP_Text balanceText;
 
-    [Header("Upgrades")]
     [SerializeField] private UpgradeManager upgrades;
     [SerializeField] private Button tapPowerButton;
     [SerializeField] private TMP_Text tapPowerText;
@@ -19,7 +17,6 @@ public class GameUI : MonoBehaviour
     [SerializeField] private Button autoClickerButton;
     [SerializeField] private TMP_Text autoClickerText;
 
-    [Header("Shard Shop")]
     [SerializeField] private ShardManager shardManager;
     [SerializeField] private TMP_Text shardsText;
     [SerializeField] private GameObject shopPanel;
@@ -28,234 +25,115 @@ public class GameUI : MonoBehaviour
     [SerializeField] private TMP_Text[] skinButtonTexts;
     [SerializeField] private Image[] skinIcons;
 
-    [Header("Audio")]
     [SerializeField] private AudioManager audioManager;
     [SerializeField] private Slider volumeSlider;
 
     private void OnEnable()
     {
-        if (clicker != null)
+        clicker.OnHealthChanged += UpdateHealthUI;
+        clicker.OnBalanceChanged += UpdateBalanceUI;
+
+        upgrades.OnTapUpgradeChanged += UpdateTapButton;
+        upgrades.OnCoinUpgradeChanged += UpdateCoinButton;
+        upgrades.OnAutoUpgradeChanged += UpdateAutoButton;
+
+        tapPowerButton.onClick.AddListener(upgrades.BuyTapUpgrade);
+        coinMultiplierButton.onClick.AddListener(upgrades.BuyCoinUpgrade);
+        autoClickerButton.onClick.AddListener(upgrades.BuyAutoUpgrade);
+
+        shardManager.OnShardsChanged += UpdateShardsUI;
+        shardManager.OnShopUpdated += UpdateShopUI;
+        shopToggleButton.onClick.AddListener(ToggleShop);
+
+        for (int i = 0; i < skinButtons.Length; i++)
         {
-            clicker.OnHealthChanged += UpdateHealthUI;
-            clicker.OnBalanceChanged += UpdateBalanceUI;
+            int skinIndex = i;
+            skinButtons[i].onClick.AddListener(() => shardManager.SelectOrBuySkin(skinIndex));
         }
 
-        if (upgrades != null)
-        {
-            upgrades.OnTapUpgradeChanged += UpdateTapButton;
-            upgrades.OnCoinUpgradeChanged += UpdateCoinButton;
-            upgrades.OnAutoUpgradeChanged += UpdateAutoButton;
-        }
-
-        if (tapPowerButton != null && upgrades != null)
-        {
-            tapPowerButton.onClick.AddListener(upgrades.BuyTapUpgrade);
-        }
-
-        if (coinMultiplierButton != null && upgrades != null)
-        {
-            coinMultiplierButton.onClick.AddListener(upgrades.BuyCoinUpgrade);
-        }
-
-        if (autoClickerButton != null && upgrades != null)
-        {
-            autoClickerButton.onClick.AddListener(upgrades.BuyAutoUpgrade);
-        }
-
-        if (shardManager != null)
-        {
-            shardManager.OnShardsChanged += UpdateShardsUI;
-            shardManager.OnShopUpdated += UpdateShopUI;
-        }
-
-        if (shopToggleButton != null)
-        {
-            shopToggleButton.onClick.AddListener(ToggleShop);
-        }
-
-        if (skinButtons != null)
-        {
-            for (int i = 0; i < skinButtons.Length; i++)
-            {
-                int skinIndex = i;
-                if (skinButtons[i] != null)
-                {
-                    skinButtons[i].onClick.AddListener(() => OnSkinClicked(skinIndex));
-                }
-            }
-        }
-
-        if (volumeSlider != null && audioManager != null)
-        {
-            volumeSlider.onValueChanged.AddListener(audioManager.SetMasterVolume);
-        }
+        volumeSlider.onValueChanged.AddListener(audioManager.SetMasterVolume);
     }
 
     private void OnDisable()
     {
-        if (clicker != null)
-        {
-            clicker.OnHealthChanged -= UpdateHealthUI;
-            clicker.OnBalanceChanged -= UpdateBalanceUI;
-        }
+        clicker.OnHealthChanged -= UpdateHealthUI;
+        clicker.OnBalanceChanged -= UpdateBalanceUI;
 
-        if (upgrades != null)
-        {
-            upgrades.OnTapUpgradeChanged -= UpdateTapButton;
-            upgrades.OnCoinUpgradeChanged -= UpdateCoinButton;
-            upgrades.OnAutoUpgradeChanged -= UpdateAutoButton;
-        }
+        upgrades.OnTapUpgradeChanged -= UpdateTapButton;
+        upgrades.OnCoinUpgradeChanged -= UpdateCoinButton;
+        upgrades.OnAutoUpgradeChanged -= UpdateAutoButton;
 
-        if (tapPowerButton != null && upgrades != null)
-        {
-            tapPowerButton.onClick.RemoveListener(upgrades.BuyTapUpgrade);
-        }
+        tapPowerButton.onClick.RemoveListener(upgrades.BuyTapUpgrade);
+        coinMultiplierButton.onClick.RemoveListener(upgrades.BuyCoinUpgrade);
+        autoClickerButton.onClick.RemoveListener(upgrades.BuyAutoUpgrade);
 
-        if (coinMultiplierButton != null && upgrades != null)
-        {
-            coinMultiplierButton.onClick.RemoveListener(upgrades.BuyCoinUpgrade);
-        }
+        shardManager.OnShardsChanged -= UpdateShardsUI;
+        shardManager.OnShopUpdated -= UpdateShopUI;
+        shopToggleButton.onClick.RemoveListener(ToggleShop);
 
-        if (autoClickerButton != null && upgrades != null)
-        {
-            autoClickerButton.onClick.RemoveListener(upgrades.BuyAutoUpgrade);
-        }
+        for (int i = 0; i < skinButtons.Length; i++)
+            skinButtons[i].onClick.RemoveAllListeners();
 
-        if (shardManager != null)
-        {
-            shardManager.OnShardsChanged -= UpdateShardsUI;
-            shardManager.OnShopUpdated -= UpdateShopUI;
-        }
-
-        if (shopToggleButton != null)
-        {
-            shopToggleButton.onClick.RemoveListener(ToggleShop);
-        }
-
-        if (skinButtons != null)
-        {
-            for (int i = 0; i < skinButtons.Length; i++)
-            {
-                if (skinButtons[i] != null)
-                {
-                    skinButtons[i].onClick.RemoveAllListeners();
-                }
-            }
-        }
-
-        if (volumeSlider != null && audioManager != null)
-        {
-            volumeSlider.onValueChanged.RemoveListener(audioManager.SetMasterVolume);
-        }
+        volumeSlider.onValueChanged.RemoveListener(audioManager.SetMasterVolume);
     }
 
     private void ToggleShop()
     {
-        if (shopPanel != null)
-        {
-            shopPanel.SetActive(!shopPanel.activeSelf);
-        }
-    }
-
-    private void OnSkinClicked(int index)
-    {
-        if (shardManager != null)
-        {
-            shardManager.SelectOrBuySkin(index);
-        }
+        shopPanel.SetActive(!shopPanel.activeSelf);
     }
 
     private void UpdateHealthUI(int currentHp, int maxHp)
     {
-        if (hpSlider != null)
-        {
-            hpSlider.maxValue = maxHp;
-            hpSlider.value = currentHp;
-        }
-
-        if (hpText != null)
-        {
-            hpText.text = $"{FormatNumber(currentHp)} / {FormatNumber(maxHp)}";
-        }
+        hpSlider.maxValue = maxHp;
+        hpSlider.value = currentHp;
+        hpText.text = $"{FormatNumber(currentHp)} / {FormatNumber(maxHp)}";
     }
 
     private void UpdateBalanceUI(int balance)
     {
-        if (balanceText != null)
-        {
-            balanceText.text = $"Coins: {FormatNumber(balance)}";
-        }
+        balanceText.text = $"Coins: {FormatNumber(balance)}";
     }
 
     private void UpdateShardsUI(float shards)
     {
-        if (shardsText != null)
-        {
-            string formatted = shards < 1000f ? $"{shards:0.#}" : FormatNumber(Mathf.FloorToInt(shards));
-            shardsText.text = $"Shards: {formatted}";
-        }
+        string formatted = shards < 1000f ? $"{shards:0.#}" : FormatNumber(Mathf.FloorToInt(shards));
+        shardsText.text = $"Shards: {formatted}";
     }
 
     private void UpdateShopUI()
     {
-        if (shardManager == null || skinButtons == null)
-        {
-            return;
-        }
-
         for (int i = 0; i < skinButtons.Length; i++)
         {
             bool unlocked = shardManager.IsUnlocked(i);
             bool equipped = shardManager.SelectedSkinIndex == i;
             int cost = shardManager.GetCost(i);
 
-            if (skinButtons[i] != null)
-            {
-                skinButtons[i].interactable = unlocked || shardManager.Shards >= cost;
-            }
+            skinButtons[i].interactable = unlocked || shardManager.Shards >= cost;
+            skinIcons[i].sprite = shardManager.GetSkinSprite(i);
 
-            if (skinIcons != null && i < skinIcons.Length && skinIcons[i] != null)
-            {
-                Sprite s = shardManager.GetSkinSprite(i);
-                if (s != null) skinIcons[i].sprite = s;
-            }
-
-            if (skinButtonTexts != null && i < skinButtonTexts.Length && skinButtonTexts[i] != null)
-            {
-                string multText = $"{shardManager.GetMultiplier(i):0.#}x Coins";
-                if (equipped) skinButtonTexts[i].text = $"Equipped ({multText})";
-                else if (unlocked) skinButtonTexts[i].text = $"Equip ({multText})";
-                else skinButtonTexts[i].text = $"{FormatNumber(cost)} Shards\n({multText})";
-            }
+            string multText = $"{shardManager.GetMultiplier(i):0.#}x Coins";
+            if (equipped)
+                skinButtonTexts[i].text = $"Equipped ({multText})";
+            else if (unlocked)
+                skinButtonTexts[i].text = $"Equip ({multText})";
+            else
+                skinButtonTexts[i].text = $"{FormatNumber(cost)} Shards\n({multText})";
         }
     }
 
-    private void UpdateTapButton(int level, int cost, bool canAfford)
-    {
+    private void UpdateTapButton(int level, int cost, bool canAfford) =>
         SetUpgradeButton(tapPowerButton, tapPowerText, "Tap Power", level, cost, canAfford);
-    }
 
-    private void UpdateCoinButton(int level, int cost, bool canAfford)
-    {
+    private void UpdateCoinButton(int level, int cost, bool canAfford) =>
         SetUpgradeButton(coinMultiplierButton, coinMultiplierText, "Coin Boost", level, cost, canAfford);
-    }
 
-    private void UpdateAutoButton(int level, int cost, bool canAfford)
-    {
+    private void UpdateAutoButton(int level, int cost, bool canAfford) =>
         SetUpgradeButton(autoClickerButton, autoClickerText, "Auto-Clicker", level, cost, canAfford);
-    }
 
     private static void SetUpgradeButton(Button button, TMP_Text label, string title, int level, int cost, bool canAfford)
     {
-        if (button != null)
-        {
-            button.interactable = canAfford;
-        }
-
-        if (label != null)
-        {
-            label.text = $"{title} (Lv.{level})\nCost: {FormatNumber(cost)}";
-        }
+        button.interactable = canAfford;
+        label.text = $"{title} (Lv.{level})\nCost: {FormatNumber(cost)}";
     }
 
     private static string FormatNumber(int value)

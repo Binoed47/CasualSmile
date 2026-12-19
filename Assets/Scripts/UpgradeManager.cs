@@ -4,20 +4,19 @@ using UnityEngine;
 
 public class UpgradeManager : MonoBehaviour
 {
-    [Header("References")]
     [SerializeField] private ClickerController clicker;
 
-    [Header("Tap Power Upgrade")]
+    [Header("Tap Power")]
     [SerializeField] private int tapUpgradeBaseCost = 10;
     [SerializeField] private float tapCostMultiplier = 1.35f;
     [SerializeField] private int tapDamageBonus = 5;
 
-    [Header("Coin Multiplier Upgrade")]
+    [Header("Coin Boost")]
     [SerializeField] private int coinUpgradeBaseCost = 25;
     [SerializeField] private float coinCostMultiplier = 1.45f;
     [SerializeField] private float coinMultiplierBonus = 0.25f;
 
-    [Header("Auto-Clicker Upgrade")]
+    [Header("Auto-Clicker")]
     [SerializeField] private int autoUpgradeBaseCost = 70;
     [SerializeField] private float autoCostMultiplier = 1.55f;
     [SerializeField] private int autoBaseDamage = 8;
@@ -47,18 +46,12 @@ public class UpgradeManager : MonoBehaviour
 
     private void OnEnable()
     {
-        if (clicker != null)
-        {
-            clicker.OnBalanceChanged += HandleBalanceChanged;
-        }
+        clicker.OnBalanceChanged += NotifyAll;
     }
 
     private void OnDisable()
     {
-        if (clicker != null)
-        {
-            clicker.OnBalanceChanged -= HandleBalanceChanged;
-        }
+        clicker.OnBalanceChanged -= NotifyAll;
 
         if (autoClickRoutine != null)
         {
@@ -69,16 +62,12 @@ public class UpgradeManager : MonoBehaviour
 
     private void Start()
     {
-        int currentBalance = clicker != null ? clicker.Balance : 0;
-        NotifyAll(currentBalance);
+        NotifyAll(clicker.Balance);
     }
 
     public void BuyTapUpgrade()
     {
-        if (clicker == null || !clicker.TrySpendCoins(tapCost))
-        {
-            return;
-        }
+        if (!clicker.TrySpendCoins(tapCost)) return;
 
         tapLevel++;
         clicker.AddTapDamage(tapDamageBonus);
@@ -90,10 +79,7 @@ public class UpgradeManager : MonoBehaviour
 
     public void BuyCoinUpgrade()
     {
-        if (clicker == null || !clicker.TrySpendCoins(coinCost))
-        {
-            return;
-        }
+        if (!clicker.TrySpendCoins(coinCost)) return;
 
         coinLevel++;
         clicker.AddCoinMultiplier(coinMultiplierBonus);
@@ -105,26 +91,16 @@ public class UpgradeManager : MonoBehaviour
 
     public void BuyAutoUpgrade()
     {
-        if (clicker == null || !clicker.TrySpendCoins(autoCost))
-        {
-            return;
-        }
+        if (!clicker.TrySpendCoins(autoCost)) return;
 
         autoLevel++;
         autoCost = Mathf.CeilToInt(autoCost * autoCostMultiplier);
 
         if (autoClickRoutine == null)
-        {
             autoClickRoutine = StartCoroutine(AutoClickLoop());
-        }
 
         OnUpgradePurchased?.Invoke();
         NotifyAll(clicker.Balance);
-    }
-
-    private void HandleBalanceChanged(int balance)
-    {
-        NotifyAll(balance);
     }
 
     private void NotifyAll(int balance)
@@ -149,11 +125,7 @@ public class UpgradeManager : MonoBehaviour
             }
 
             yield return wait;
-
-            if (clicker != null)
-            {
-                clicker.ApplyHit(autoBaseDamage * autoLevel);
-            }
+            clicker.ApplyHit(autoBaseDamage * autoLevel);
         }
 
         autoClickRoutine = null;

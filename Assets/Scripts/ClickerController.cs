@@ -4,17 +4,14 @@ using UnityEngine.UI;
 
 public class ClickerController : MonoBehaviour
 {
-    [Header("References")]
     [SerializeField] private Image emojiImage;
     [SerializeField] private Image crackImage;
     [SerializeField] private Button emojiButton;
     [SerializeField] private ShardManager shardManager;
 
-    [Header("Sprites")]
     [SerializeField] private Sprite[] emojiSprites;
     [SerializeField] private Sprite[] crackSprites;
 
-    [Header("Gameplay")]
     [SerializeField] private int baseMaxHp = 100;
     [SerializeField] private int hpStepPerEmoji = 50;
     [SerializeField] private int tapDamage = 10;
@@ -29,7 +26,6 @@ public class ClickerController : MonoBehaviour
     public event Action OnEmojiBroken;
 
     public int Balance => balance;
-    public int TapDamage => tapDamage;
 
     private int currentEmojiIndex;
     private int maxHp;
@@ -39,18 +35,12 @@ public class ClickerController : MonoBehaviour
 
     private void OnEnable()
     {
-        if (emojiButton != null)
-        {
-            emojiButton.onClick.AddListener(HandleEmojiClick);
-        }
+        emojiButton.onClick.AddListener(HandleEmojiClick);
     }
 
     private void OnDisable()
     {
-        if (emojiButton != null)
-        {
-            emojiButton.onClick.RemoveListener(HandleEmojiClick);
-        }
+        emojiButton.onClick.RemoveListener(HandleEmojiClick);
     }
 
     private void Start()
@@ -58,15 +48,10 @@ public class ClickerController : MonoBehaviour
         maxHp = baseMaxHp;
         currentHp = maxHp;
 
-        if (emojiSprites != null && emojiSprites.Length > 0 && emojiImage != null)
-        {
+        if (emojiSprites.Length > 0)
             emojiImage.sprite = emojiSprites[0];
-        }
 
-        if (crackImage != null)
-        {
-            crackImage.enabled = false;
-        }
+        crackImage.enabled = false;
 
         OnHealthChanged?.Invoke(currentHp, maxHp);
         OnBalanceChanged?.Invoke(balance);
@@ -80,9 +65,7 @@ public class ClickerController : MonoBehaviour
     public bool TrySpendCoins(int amount)
     {
         if (amount < 0 || balance < amount)
-        {
             return false;
-        }
 
         balance -= amount;
         OnBalanceChanged?.Invoke(balance);
@@ -103,7 +86,7 @@ public class ClickerController : MonoBehaviour
     {
         int damage = CalculateDamage(baseDamage, out bool isCrit);
         currentHp = Mathf.Max(0, currentHp - damage);
-        float totalMultiplier = coinMultiplier * (shardManager != null ? shardManager.CurrentCoinMultiplier : 1f);
+        float totalMultiplier = coinMultiplier * shardManager.CurrentCoinMultiplier;
         balance += Mathf.RoundToInt(coinsPerHit * totalMultiplier);
 
         OnEmojiHit?.Invoke(damage, isCrit);
@@ -131,12 +114,7 @@ public class ClickerController : MonoBehaviour
 
     private void UpdateCrackOverlay()
     {
-        if (crackImage == null || crackSprites == null || crackSprites.Length == 0 || maxHp <= 0)
-        {
-            return;
-        }
-
-        if (currentHp >= maxHp)
+        if (crackSprites.Length == 0 || currentHp >= maxHp)
         {
             crackImage.enabled = false;
             return;
@@ -151,13 +129,10 @@ public class ClickerController : MonoBehaviour
 
     private void SpawnNextEmoji()
     {
-        if (emojiSprites != null && emojiSprites.Length > 0)
+        if (emojiSprites.Length > 0)
         {
             currentEmojiIndex = (currentEmojiIndex + 1) % emojiSprites.Length;
-            if (emojiImage != null)
-            {
-                emojiImage.sprite = emojiSprites[currentEmojiIndex];
-            }
+            emojiImage.sprite = emojiSprites[currentEmojiIndex];
         }
 
         maxHp += hpStepPerEmoji;

@@ -8,20 +8,13 @@ public class Shard : MonoBehaviour
 
     public void SetSprite(Sprite sprite)
     {
-        if (spriteRenderer != null && sprite != null)
-        {
-            spriteRenderer.sprite = sprite;
-        }
+        spriteRenderer.sprite = sprite;
     }
 
     public void Launch(Vector2 force, float torque)
     {
-        if (rb != null)
-        {
-            rb.AddForce(force, ForceMode2D.Impulse);
-            rb.AddTorque(torque, ForceMode2D.Impulse);
-        }
-
+        rb.AddForce(force, ForceMode2D.Impulse);
+        rb.AddTorque(torque, ForceMode2D.Impulse);
         Destroy(gameObject, lifeTime);
     }
 }
